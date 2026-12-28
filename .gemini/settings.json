@@ -3,9 +3,9 @@
     "hideTips": true,
     "hideBanner": true,
     "accessibility": {
-      "disableLoadingPhrases": true,
       "enableLoadingPhrases": false
-    }
+    },
+    "loadingPhrases": "off"
   },
   "security": {
     "auth": {
